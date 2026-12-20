@@ -16,7 +16,7 @@ Tap a chord and you can hear it. The app calculates each string’s pitch from t
 
 One problem I worked on was making *Trending* feel different from *Most popular*. In one test, a character with 300 messages and a burst of recent activity tops *Trending*, while a long-time favorite with 5,000 messages leads *Most popular*.
 
-[Ranking logic](https://github.com/lvsmsmch/ai-chat-app-server/blob/main/src/main/kotlin/com/lvsmsmch/aichat/utils/updaters/DiscoverRanking.kt) · [Ranking tests](https://github.com/lvsmsmch/ai-chat-app-server/blob/main/src/test/kotlin/com/lvsmsmch/aichat/discover/DiscoverRankingTest.kt)
+[App screenshots](https://lunivo.q7apps.online/#screens) · [Ranking logic](https://github.com/lvsmsmch/ai-chat-app-server/blob/main/src/main/kotlin/com/lvsmsmch/aichat/utils/updaters/DiscoverRanking.kt) · [Ranking tests](https://github.com/lvsmsmch/ai-chat-app-server/blob/main/src/test/kotlin/com/lvsmsmch/aichat/discover/DiscoverRankingTest.kt)
 
 ## Puzzle games · Defold and Lua
 
